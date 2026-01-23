@@ -23,7 +23,7 @@ Sharpening Skills In:
 
 ## 📄 Certifications
 
-◘ CompTia Security+ (In progress)
+◘ CompTia Security+ 
 
 ## 🚧 Currently Working On
 
