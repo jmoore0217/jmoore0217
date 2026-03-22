@@ -1,5 +1,5 @@
 ## About Me 👨🏾‍💻 
-Hello, I’m an aspiring Information Security Analyst currently pursuing a degree in Information Systems Management at UMass Global. I’m interested in how governance, risk management, and compliance support secure and resilient organizations.
+Hello, I’m an aspiring Information Security Analyst currently pursuing a degree in Information Technology at UMass Global. I’m interested in how governance, risk management, and compliance support secure and resilient organizations.
 
 I am using GitHub to document my learning, share projects related to risk assessments, security frameworks, compliance concepts, and security documentation, and to continuously build practical skills aligned with real-world GRC roles.
 
