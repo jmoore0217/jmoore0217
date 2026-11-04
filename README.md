@@ -1,43 +1,57 @@
 ## About Me 👨🏾‍💻 
-Hello, I’m an aspiring Information Security Analyst currently pursuing a degree in Information Technology at UMass Global. I’m interested in how governance, risk management, and compliance support secure and resilient organizations.
+I'm an aspiring Application Security professional currently pursuing a degree in Information Technology at UMass Global. I'm interested in securing web applications, identifying software vulnerabilities, and understanding how security can be integrated throughout the Software Development Lifecycle (SDLC).
 
-I am using GitHub to document my learning, share projects related to risk assessments, security frameworks, compliance concepts, and security documentation, and to continuously build practical skills aligned with real-world GRC roles.
+I'm using GitHub to document my learning journey, develop hands-on application security skills, and share projects involving web application security testing, vulnerability assessments, API security, threat modeling, and secure software development.
+
+My goal is to build practical skills in identifying application security risks, testing vulnerabilities, documenting findings, and recommending remediation strategies that help organizations develop secure and resilient applications.
 
 ## 🛠 Skills & Focus Areas
 
 Sharpening Skills In:
+◘ Application Security (AppSec) fundamentals
 
-◘ Governance, Risk & Compliance (GRC)
+◘ OWASP Top 10 and common web application vulnerabilities
 
-◘ Risk assessments, risk analysis, and risk registers
+◘ Web application security testing using Burp Suite
 
-◘ Security policies, standards, and procedures
+◘ API security testing and authentication mechanisms
 
-◘ NIST CSF, NIST SP 800-53, and ISO/IEC 27001
+◘ Vulnerability identification, analysis, and remediation
 
-◘ SOC 2 and compliance fundamentals
+◘ Threat modeling methodologies, including STRIDE
 
-◘ Audit preparation, control testing, and evidence collection
+◘ Python scripting and security testing automation
 
-◘ Security documentation, reporting, and control mapping
+◘ SQL, HTTP/HTTPS, REST APIs, and web technologies
 
+◘ Secure Software Development Lifecycle (SSDLC)
+
+◘ Static and Dynamic Application Security Testing (SAST/DAST)
+
+◘ Security documentation, vulnerability reporting, and risk assessments
 ## 📄 Certifications
 
 ◘ CompTia Security+ 
 
 ## 🚧 Currently Working On
 
-◘ Deepening my understanding of GRC engineering principles and how they apply to real-world organizations
+◘ Studying the OWASP Top 10 and understanding common web application vulnerabilities
 
-◘ Studying risk assessment methodologies and building sample risk registers
+◘ Learning Burp Suite to inspect HTTP requests and perform web application security testing
 
-◘ Learning and applying NIST CSF, NIST SP 800-53, and ISO 27001 controls
+◘ Practicing API security testing, authentication, and authorization assessments
 
-◘ Practicing security policy and procedure development
+◘ Learning STRIDE threat modeling and creating application data flow diagrams
 
-◘ Exploring audit preparation, compliance evidence collection, and control mapping
+◘ Developing Python skills for security testing and automation
 
-◘ Documenting GRC-related projects, notes, and labs on GitHub
+◘ Exploring SAST, DAST, and Software Composition Analysis (SCA)
+
+◘ Building hands-on application security projects and documenting findings on GitHub
+
+◘ Understanding secure coding practices and integrating security into the SDLC
+
+
 <!--
 **jmoore0217/jmoore0217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
