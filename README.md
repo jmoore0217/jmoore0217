@@ -1,9 +1,10 @@
 ## About Me 👨🏾‍💻 
-I'm an aspiring Application Security professional currently pursuing a degree in Information Technology at UMass Global. I'm interested in securing web applications, identifying software vulnerabilities, and understanding how security can be integrated throughout the Software Development Lifecycle (SDLC).
+I'm an Information Technology graduate from UMass Global with a professional background in Software Quality Assurance, documentation, and governance. I'm passionate about Application Security, with a growing interest in securing web applications, identifying software vulnerabilities, and integrating security practices throughout the Software Development Lifecycle.
 
-I'm using GitHub to document my learning journey, develop hands-on application security skills, and share projects involving web application security testing, vulnerability assessments, API security, threat modeling, and secure software development.
+My experience in software testing, defect identification, technical documentation, and governance has helped me develop a strong foundation in evaluating software quality, identifying potential risks, and supporting process improvements. I'm now expanding these skills into application security through hands-on learning, practical security testing, and vulnerability research.
+I use GitHub to document my learning journey, showcase projects, and develop practical skills in web application security, API security, vulnerability assessments, threat modeling, and secure software development.
+My goal is to combine my experience in QA, documentation, and governance with application security knowledge to identify security risks, communicate technical findings, recommend remediation strategies, and help organizations build secure and resilient applications.
 
-My goal is to build practical skills in identifying application security risks, testing vulnerabilities, documenting findings, and recommending remediation strategies that help organizations develop secure and resilient applications.
 
 ## 🛠 Skills & Focus Areas
 
